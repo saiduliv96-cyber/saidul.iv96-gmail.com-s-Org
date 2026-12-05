@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@media print {
+  @page {
+    size: A5 portrait;
+    margin: 0.25in !important;
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html, body {
+    background-color: white !important;
+    color: black !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: 100% !important;
+    overflow: hidden !important;
+  }
+
+  /* Keep base containers visible */
+  body, #root, #root > div {
+    visibility: visible !important;
+    background: white !important;
+    height: auto !important;
+    max-height: 100% !important;
+    overflow: hidden !important;
+  }
+
+  /* Hide app navigation, header, footer, interactive buttons, and non-printable elements */
+  header,
+  nav,
+  footer,
+  button,
+  .no-print,
+  .print\:hidden,
+  #app-header,
+  #btn-global-back {
+    display: none !important;
+  }
+
+  /* If printing from inside main app modal, hide background dashboard */
+  body:has(#printable-memo-document) main,
+  body:has(#printable-karigor-bill-document) main {
+    display: none !important;
+  }
+
+  .fixed.inset-0:not(:has(#printable-memo-document)):not(:has(#printable-karigor-bill-document)) {
+    display: none !important;
+  }
+
+  .fixed.inset-0 {
+    background: transparent !important;
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: none !important;
+    position: static !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Explicitly enforce display & visibility for the A5 memo strictly on 1 single page inside 0.25in margin */
+  #printable-memo-document {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 135mm !important;
+    height: 192mm !important;
+    max-height: 194mm !important;
+    background: white !important;
+    color: black !important;
+    overflow: hidden !important;
+    page-break-after: avoid !important;
+    page-break-inside: avoid !important;
+    page-break-before: avoid !important;
+    break-after: avoid !important;
+    break-inside: avoid !important;
+    break-before: avoid !important;
+  }
+
+  #printable-memo-document *,
+  #printable-karigor-bill-document,
+  #printable-karigor-bill-document * {
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  #printable-karigor-bill-document {
+    display: block !important;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 135mm !important;
+    background: white !important;
+    color: black !important;
+  }
+}
+
+/* Black & White Soft Ambient Theme */
+.theme-monochrome-soft {
+  background-color: #0d0e11 !important;
+  color: #f3f4f6 !important;
+  background-image: 
+    radial-gradient(ellipse 90% 45% at 50% -10%, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.03) 40%, transparent 75%),
+    radial-gradient(circle at 100% 100%, rgba(255, 255, 255, 0.05) 0%, transparent 40%) !important;
+  background-attachment: fixed !important;
+}
+
+.theme-monochrome-soft .bg-white {
+  background-color: #16171b !important;
+  color: #f3f4f6 !important;
+  border-color: #2c2e37 !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.3), 0 0 16px -4px rgba(255, 255, 255, 0.05) !important;
+}
+
+.theme-monochrome-soft .bg-slate-50,
+.theme-monochrome-soft .bg-slate-100 {
+  background-color: #1d1f25 !important;
+  color: #e5e7eb !important;
+  border-color: #313540 !important;
+}
+
+.theme-monochrome-soft .text-slate-900,
+.theme-monochrome-soft .text-slate-800 {
+  color: #ffffff !important;
+}
+
+.theme-monochrome-soft .text-slate-700,
+.theme-monochrome-soft .text-slate-600 {
+  color: #d1d5db !important;
+}
+
+.theme-monochrome-soft .text-slate-500,
+.theme-monochrome-soft .text-slate-400 {
+  color: #9ca3af !important;
+}
+
+.theme-monochrome-soft .border-slate-200,
+.theme-monochrome-soft .border-slate-300 {
+  border-color: #2d3039 !important;
+}
+
+.theme-monochrome-soft .divide-slate-100,
+.theme-monochrome-soft .divide-slate-200 {
+  border-color: #2b2d36 !important;
+}
+
+.theme-monochrome-soft header {
+  background-color: rgba(20, 21, 25, 0.95) !important;
+  border-color: #2d3039 !important;
+  box-shadow: 0 4px 20px -5px rgba(255, 255, 255, 0.08) !important;
+}
+
+.theme-monochrome-soft footer {
+  background-color: #101114 !important;
+  border-color: #2d3039 !important;
+}
+

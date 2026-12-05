@@ -1,0 +1,39 @@
+{
+  "id": "/",
+  "name": "আই.ভি টেইলার্স - লেটেস্ট পাঞ্জাবি স্পেশালিস্ট",
+  "short_name": "IV Tailors",
+  "description": "আই.ভি টেইলার্স (মো: আজিজার রহমান, রংপুর) - টেইলারিং শপ ম্যানেজমেন্ট ও কাস্টমার ডাটাবেজ",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

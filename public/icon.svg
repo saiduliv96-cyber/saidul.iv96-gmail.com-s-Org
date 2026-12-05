@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+  <!-- Background with subtle corner radius -->
+  <rect width="512" height="512" rx="96" fill="url(#bgGrad)" />
+  <rect x="24" y="24" width="464" height="464" rx="80" fill="none" stroke="#334155" stroke-width="4" stroke-dasharray="12 8" />
+  
+  <!-- Outer Gold Border -->
+  <circle cx="256" cy="256" r="210" fill="none" stroke="url(#goldGrad)" stroke-width="6" />
+
+  <!-- Punjabi Collar & Placket Silhouette -->
+  <path d="M190 140 C190 140 230 180 256 180 C282 180 322 140 322 140 L350 210 L300 230 L270 230 L270 380 L242 380 L242 230 L212 230 L162 210 Z" fill="url(#goldGrad)" opacity="0.9" />
+  
+  <!-- Tailor Scissors Symbol -->
+  <g transform="translate(256, 280) scale(1.1)" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Center pivot -->
+    <circle cx="0" cy="0" r="4" fill="#fbbf24" />
+    <!-- Left loop and blade -->
+    <circle cx="-35" cy="65" r="18" fill="none" stroke="#fbbf24" stroke-width="5" />
+    <path d="M-25 50 L0 0 L45 -70" stroke="#f8fafc" stroke-width="5" />
+    <!-- Right loop and blade -->
+    <circle cx="35" cy="65" r="18" fill="none" stroke="#fbbf24" stroke-width="5" />
+    <path d="M25 50 L0 0 L-45 -70" stroke="#f8fafc" stroke-width="5" />
+  </g>
+
+  <!-- Text: I.V TAILORS -->
+  <text x="256" y="440" text-anchor="middle" font-family="'Segoe UI', 'Noto Sans Bengali', sans-serif" font-weight="800" font-size="34" fill="#fbbf24" letter-spacing="3">আই.ভি টেইলার্স</text>
+  <text x="256" y="468" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="600" font-size="16" fill="#94a3b8" letter-spacing="4">RANGPUR • ESTD</text>
+</svg>
